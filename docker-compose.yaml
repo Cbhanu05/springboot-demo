@@ -1,0 +1,4 @@
+demo-app:
+  image: demo-app
+  ports:
+    - "8080:8080"
